@@ -20,7 +20,7 @@
 - Marvel Rivals 🦸
 - The Division 2 🔫
 - Fire Emblem: Three Houses 👑
-- Resident Evil: Biohazard 🧟‍♂️
+- Hades 👹
 
 
 
