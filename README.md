@@ -14,13 +14,13 @@
 ## Things I am Reading 📖:
 - Kagurabachi by Takeru Hokazono ⚔️
 - Choujin X by Sui Ishida 🐦‍⬛
-- The Devils by Joe Abercombie 🧛
+- Ring Shout by P. Djèli Clark 🗡️
 
 ## Games I am Playing 🎮:
-- Marvel Rivals 🦸
-- The Division 2 🔫
-- Fire Emblem: Three Houses 👑
-- Hades 👹
+- GTA VI 🔫
+- Baldur's Gate 3 🦑
+- Kingdom Come Deliverance II 👑
+- Hades 2 👹
 
 
 
